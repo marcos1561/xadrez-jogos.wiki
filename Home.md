@@ -1,1 +1,3 @@
-Welcome to the xadrez-jogos wiki!
+Bem vindo a xadrez-jogos wiki!
+
+No momento, apenas a página do estado atual do projeto existe.
