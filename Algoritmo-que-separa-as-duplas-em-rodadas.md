@@ -1,3 +1,4 @@
+#  Funcionamento 
 Após ter sido gerado uma lista com todos os jogos possíveis entre os n jogadores, o algoritmo tenta preencher rodada por rodada da seguinte forma:
 
 * Uma ponteiro vai varando jogo por jogo, na lista com todos os jogos, e tentando colocar ele na rodada. Sempre que ele consegue colocar um jogo na rodada, o ponteiro continua onde ele estava. para tentar colocar o próximo jogo (ele não retorna para o começa da lista com todos os jogos). Esse processo só acaba quando a rodada estiver completa.
