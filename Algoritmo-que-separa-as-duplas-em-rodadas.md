@@ -4,7 +4,7 @@ Após ter sido gerado uma lista com todos os jogos possíveis entre os n jogador
 
 * Caso ele não consiga colar nenhum jogo na rodada, é excluído o último jogo que foi colocado na rodada e o ponteiro retorna no jogo posterior a esse que foi excluído.
 
-* Caso o jogo a ser excluído da rodada seja o último da lista com todos os jogos, é excluído os dois últimos jogos que estão na rodada e o ponteiro retorna na dupla posterior do penúltimo jogo que está sendo excluído.
+* Caso o jogo a ser excluído da rodada seja o último da lista com todos os jogos, é excluído os dois últimos jogos que estão na rodada e o ponteiro retorna no jogo posterior do penúltimo jogo que está sendo excluído.
 
 * Caso a rodada tenha somente um jogo e é necessário excluir dois jogos da rodada, o código para e recomeça com um novo arranjo para a lista com todos os jogos.
 
