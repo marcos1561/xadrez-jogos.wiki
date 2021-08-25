@@ -5,6 +5,6 @@
 2. A rapidez do algoritmo depende em como os jogos estão arranjados. Ainda não está claro qual arranjo minimiza o tempo de execução, por isso é utilizado um arranjo aleatório.
 
 # Usabilidade
-1. O input é o output são um arquivo .txt. Para mais informações leia o README.md
+1. O input e o output são um arquivo .txt. Para mais informações leia o README.md
 
 
